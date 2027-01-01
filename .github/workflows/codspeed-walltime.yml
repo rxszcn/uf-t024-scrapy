@@ -50,7 +50,7 @@ jobs:
                   python-version: '3.15'
 
             - name: Set up uv
-              uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+              uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
               with:
                   cache-dependency-glob: |
                       pyproject.toml
@@ -61,7 +61,7 @@ jobs:
                   uv tool install --with tox-uv tox
                   tox -n -e benchmark
             - name: Run benchmarks
-              uses: CodSpeedHQ/action@78102a468f96d8e0ccb92d0ec49425753fc42062 # v5.6.0
+              uses: CodSpeedHQ/action@01e9a8a1ba73bc29137fe35fcee980e6c565fe16 # v5.8.3
               with:
                   mode: walltime
                   # No benchmark is walltime-marked on some branches (e.g.
